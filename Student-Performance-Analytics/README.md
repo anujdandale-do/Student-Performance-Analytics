@@ -3,6 +3,9 @@
 ## Project Overview
 Student Performance Analytics is a web-based dashboard designed to analyze student academic performance and attendance.
 
+## 🚀 Live Demo
+[View Live Website](https://anujdandale-do.github.io/Student-Performance-Analytics/)
+
 ## Technologies Used
 - HTML
 - CSS
