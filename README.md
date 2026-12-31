@@ -65,8 +65,8 @@ The Databricks notebook is available in the notebooks folder.
 ### Dataset Loading and Data Cleaning
 ![Databricks Dataset Cleaning](Student-Performance-Analytics/screenshots/databricks-dataset-cleaning.png.png)
 
-### Student Performance Analysis
+### Student Performance Dashboard
 ![Databricks Analysis](Student-Performance-Analytics/screenshots/databricks-analysis.png.png)
 
-### Student Performance Dashboard
+### Student Performance Analysis
 ![Dashboard](Student-Performance-Analytics/screenshots/student-performance-analytics.png.png)
