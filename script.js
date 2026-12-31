@@ -1,7 +1,7 @@
 
 async function loadStudents() {
     try {
-        const response = await fetch("Data/students.csv");
+        const response = await fetch("Student-Performance-Analytics/Data/students.csv");
         const csvText = await response.text();
 
         const rows = csvText.trim().split(/\r?\n/);
