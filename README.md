@@ -58,3 +58,4 @@ Student data analysis was performed using Databricks and Python.
 The Databricks notebook is available in the notebooks folder.
 
 ## Dashboard Screenshot
+![Student Performance Dashboard](Student-Performance-Analytics/screenshots/dashboard.png)
